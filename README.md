@@ -1,0 +1,2 @@
+# Jamshid
+Amaliy ish2
